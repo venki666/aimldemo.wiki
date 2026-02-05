@@ -99,7 +99,38 @@ We will detect button presses and show messages on the screen.
 
 Step 7: Simple Button Example Code
 Copy and paste the code below into a new Arduino sketch:
-C++#include <M5Stack.h>void setup() {  M5.begin();  M5.Lcd.setTextSize(2);  M5.Lcd.setCursor(10, 40);  M5.Lcd.println("Press a button");}void loop() {  M5.update();   // Update button states  if (M5.BtnA.wasPressed()) {    M5.Lcd.fillScreen(BLACK);    M5.Lcd.setCursor(10, 40);    M5.Lcd.println("Button A Pressed");  }  if (M5.BtnB.wasPressed()) {    M5.Lcd.fillScreen(BLACK);    M5.Lcd.setCursor(10, 40);    M5.Lcd.println("Button B Pressed");  }  if (M5.BtnC.wasPressed()) {    M5.Lcd.fillScreen(BLACK);    M5.Lcd.setCursor(10, 40);    M5.Lcd.println("Button C Pressed");  }}``Show more lines
+```
+#include <M5Stack.h>
+
+void setup() {
+  M5.begin();
+  M5.Lcd.setTextSize(2);
+  M5.Lcd.setCursor(10, 40);
+  M5.Lcd.println("Press a button");
+}
+
+void loop() {
+  M5.update();   // Update button states
+
+  if (M5.BtnA.wasPressed()) {
+    M5.Lcd.fillScreen(BLACK);
+    M5.Lcd.setCursor(10, 40);
+    M5.Lcd.println("Button A Pressed");
+  }
+
+  if (M5.BtnB.wasPressed()) {
+    M5.Lcd.fillScreen(BLACK);
+    M5.Lcd.setCursor(10, 40);
+    M5.Lcd.println("Button B Pressed");
+  }
+
+  if (M5.BtnC.wasPressed()) {
+    M5.Lcd.fillScreen(BLACK);
+    M5.Lcd.setCursor(10, 40);
+    M5.Lcd.println("Button C Pressed");
+  }
+}
+```
 
 Step 8: Upload the Code
 
@@ -125,3 +156,14 @@ Arduino IDE provides a simple development environment on macOS
 ESP32 and M5Stack libraries enable development for M5Core devices
 Button handling uses M5.update() and BtnX.wasPressed()
 This is a foundation for creating menus, controls, and user interfaces
+
+Screenshots of Implementation/Execution of the code
+
+Caption: Screenshot showing serial output of Euler Angles
+
+![alt](https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_output_ss.png)
+
+<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_output_ss.png" alt="Euler Serial" style="width:320; height:280;">
+
+<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_plot_ss.png" alt="Euler Plot" style="width:50%; height:auto;">
+
