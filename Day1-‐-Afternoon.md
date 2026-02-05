@@ -163,7 +163,8 @@ Caption: Screenshot showing serial output of Euler Angles
 
 ![alt](https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_output_ss.png)
 
-<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_output_ss.png" alt="Euler Serial" style="width:320; height:280;">
+<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_output_ss.png" width="480"/>
 
-<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_plot_ss.png" alt="Euler Plot" style="width:50%; height:auto;">
+
+<img src="https://github.com/venki666/aimldemo/blob/main/Day2/results/euler_uart_serial_plot_ss.png" width="480" />
 
